@@ -1,0 +1,88 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-11",
+      "brushings": 2,
+      "floss": true,
+      "mouthwash": false,
+      "quadrantSeconds": [
+        30,
+        30,
+        28,
+        30
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "brushings": 2,
+      "floss": true,
+      "mouthwash": true,
+      "quadrantSeconds": [
+        30,
+        29,
+        30,
+        30
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "brushings": 1,
+      "floss": false,
+      "mouthwash": false,
+      "quadrantSeconds": [
+        25,
+        20,
+        15,
+        22
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "brushings": 2,
+      "floss": true,
+      "mouthwash": false,
+      "quadrantSeconds": [
+        30,
+        30,
+        26,
+        30
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "brushings": 2,
+      "floss": true,
+      "mouthwash": true,
+      "quadrantSeconds": [
+        30,
+        30,
+        30,
+        30
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "brushings": 2,
+      "floss": false,
+      "mouthwash": false,
+      "quadrantSeconds": [
+        30,
+        28,
+        24,
+        30
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "brushings": 2,
+      "floss": true,
+      "mouthwash": false,
+      "quadrantSeconds": [
+        30,
+        30,
+        29,
+        30
+      ]
+    }
+  ]
+}
